@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T21:43:25+00:00",
+ "generated_at": "2026-11-29T01:16:19+00:00",
  "generic": {
   "avg": 8.73,
   "n": 3,
@@ -8,7 +8,7 @@
    {
     "pollster": "Ipsos",
     "end_date": "2026-11-02",
-    "age": 26,
+    "age": 27,
     "population": "lv",
     "sample_size": 1212,
     "dem": 52.0,
@@ -16,12 +16,12 @@
     "margin": 8.33,
     "partisan": false,
     "url": "https://www.ipsos.com/en-us/reutersipsos-early-november-survey",
-    "weight": 0.392
+    "weight": 0.373
    },
    {
     "pollster": "Pew Research Center",
     "end_date": "2026-10-04",
-    "age": 55,
+    "age": 56,
     "population": "rv",
     "sample_size": 3917,
     "dem": 44.0,
@@ -29,12 +29,12 @@
     "margin": 10.0,
     "partisan": false,
     "url": "https://www.pewresearch.org/politics/2026/10/08/with-americans-in-a-sour-mood-democratic-voters-are-more-engaged-in-midterms",
-    "weight": 0.099
+    "weight": 0.094
    },
    {
     "pollster": "YouGov - CBS News",
     "end_date": "2026-10-02",
-    "age": 57,
+    "age": 58,
     "population": "lv",
     "sample_size": 1572,
     "dem": 54.0,
@@ -42,7 +42,7 @@
     "margin": 9.09,
     "partisan": false,
     "url": "https://assets1.cbsnewsstatic.com/hub/cms/prod_cms_alt/file/2026/10/04/0957ee32-a848-4872-b659-14303d3d3734/cbsnews_20261004_sun.pdf",
-    "weight": 0.089
+    "weight": 0.085
    }
   ]
  },
@@ -412,11 +412,11 @@
      "rep_party": "R",
      "place": null,
      "yes": null,
-     "center": 0.75,
-     "lo": 0.75,
-     "hi": 0.75,
-     "rating": "Toss-up, slight edge Holscher",
-     "n_polls": 3
+     "center": -0.17,
+     "lo": -0.17,
+     "hi": -0.17,
+     "rating": "Toss-up",
+     "n_polls": 6
     }
    ]
   },
@@ -452,11 +452,11 @@
      "rep_party": "R",
      "place": null,
      "yes": null,
-     "center": 12.09,
-     "lo": 11.7,
-     "hi": 12.49,
+     "center": 13.24,
+     "lo": 12.85,
+     "hi": 13.64,
      "rating": "Solid Pingree",
-     "n_polls": 4
+     "n_polls": 3
     }
    ]
   },
@@ -580,11 +580,11 @@
      "rep_party": "R",
      "place": null,
      "yes": null,
-     "center": 14.42,
-     "lo": 12.54,
-     "hi": 14.54,
+     "center": 14.39,
+     "lo": 12.51,
+     "hi": 14.51,
      "rating": "Solid Cooper",
-     "n_polls": 10
+     "n_polls": 9
     }
    ]
   },
@@ -700,11 +700,11 @@
      "rep_party": "R",
      "place": null,
      "yes": null,
-     "center": -0.81,
-     "lo": -0.81,
-     "hi": -0.81,
-     "rating": "Toss-up, slight edge Abbott",
-     "n_polls": 3
+     "center": -2.4,
+     "lo": -2.4,
+     "hi": -2.4,
+     "rating": "Tilt Abbott",
+     "n_polls": 13
     }
    ]
   },
