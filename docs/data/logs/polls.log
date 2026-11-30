@@ -1,13 +1,13 @@
 fetched 12 generic-ballot polls
 generic ballot: 8.73 from 3 polls
-fetched 272 us-senator polls
-ak senate: 1.62 from 4 polls
-fetched 271 governor polls
+fetched 264 us-senator polls
+ak senate: 1.95 from 3 polls
+fetched 270 governor polls
 ak governor: 7.11 from 3 polls
 ak measure2: 5.21 from 2 polls
 ca governor: 26.56 from 4 polls
 !! ca irvine-d failed: KeyError('poll_type')
-co senate: 15.56 from 1 polls
+co senate: None from 0 polls
 co governor: 17.24 from 1 polls
 !! co longmont-3c failed: KeyError('poll_type')
 !! co longmont-3d failed: KeyError('poll_type')
@@ -23,9 +23,9 @@ ks senate: 5.26 from 6 polls
 ks governor: -0.17 from 6 polls
 me senate: 6.49 from 3 polls
 me governor: 12.85 from 3 polls
-mi senate: 5.92 from 13 polls
+mi senate: 5.98 from 12 polls
 mi governor: 9.2 from 10 polls
-mn senate: 2.93 from 5 polls
+mn senate: 2.97 from 4 polls
 mn governor: 10.65 from 4 polls
 mt senate: -12.29 from 4 polls
 nc senate: 12.51 from 9 polls
