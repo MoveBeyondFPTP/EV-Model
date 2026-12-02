@@ -46,7 +46,7 @@
   }
  ],
  "ev_notes": [],
- "generated_at": "2026-12-01T09:24:14+00:00",
+ "generated_at": "2026-12-02T12:27:21+00:00",
  "assumptions": {
   "dem": 0.92,
   "rep": 0.92,
@@ -57,7 +57,7 @@
   "c_weight": 0.25,
   "c_cap": 2.0,
   "k_at_30_days": 2.0,
-  "days_left": -28,
+  "days_left": -29,
   "k_now": 0.0
  }
 }

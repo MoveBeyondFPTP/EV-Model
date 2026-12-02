@@ -1,29 +1,48 @@
-[09:23:41] ak
+[12:26:24] ak
 ak: no early-vote source configured; skipping
 No registration config; skipping
-[09:23:42] ca
+[12:26:24] ca
 ca: no early-vote source configured; skipping
 No registration config; skipping
-[09:23:42] co
+[12:26:25] co
 co: no early-vote source configured; skipping
 No registration config; skipping
-[09:23:42] fl
-  Florida snapshot 2026-11-18: mail 2,080,734, early 3,467,306
-  wrote docs/data/fl/manifest.json (0 KB)
+[12:26:25] fl
+  retry 1 for https://electionfiles.floridados.gov/countyballotreportfiles/Stats_50901_EarlyVoted.txt: HTTPError('404 Client Error: Not Found for url: https://electionfiles.floridados.gov/countyballotreportfiles/Stats_50901_EarlyVoted.txt')
+  retry 2 for https://electionfiles.floridados.gov/countyballotreportfiles/Stats_50901_EarlyVoted.txt: HTTPError('404 Client Error: Not Found for url: https://electionfiles.floridados.gov/countyballotreportfiles/Stats_50901_EarlyVoted.txt')
+  retry 3 for https://electionfiles.floridados.gov/countyballotreportfiles/Stats_50901_EarlyVoted.txt: HTTPError('404 Client Error: Not Found for url: https://electionfiles.floridados.gov/countyballotreportfiles/Stats_50901_EarlyVoted.txt')
+Traceback (most recent call last):
+  File "/home/runner/work/EV-Model/EV-Model/pipeline/build.py", line 354, in <module>
+    main()
+  File "/home/runner/work/EV-Model/EV-Model/pipeline/build.py", line 317, in main
+    florida.build(cfg, OUT_DIR, cfg["elections"][current].isoformat())
+  File "/home/runner/work/EV-Model/EV-Model/pipeline/sources/florida.py", line 122, in build
+    cur = current(election_date)
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/EV-Model/EV-Model/pipeline/sources/florida.py", line 62, in current
+    text = get(FILE.format(n=n, kind=kind)).content.decode("utf-8", "replace")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/EV-Model/EV-Model/pipeline/sources/florida.py", line 45, in get
+    raise last
+  File "/home/runner/work/EV-Model/EV-Model/pipeline/sources/florida.py", line 40, in get
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://electionfiles.floridados.gov/countyballotreportfiles/Stats_50901_EarlyVoted.txt
 No registration config; skipping
-[09:23:44] ga
+[12:26:28] ga
 ga: no early-vote source configured; skipping
 No registration config; skipping
-[09:23:44] hi
+[12:26:28] hi
 hi: no early-vote source configured; skipping
 No registration config; skipping
-[09:23:44] ia
+[12:26:29] ia
 ia: no early-vote source configured; skipping
 No registration config; skipping
-[09:23:45] ks
+[12:26:29] ks
 ks: no early-vote source configured; skipping
 No registration config; skipping
-[09:23:45] me
+[12:26:30] me
 == ME 2026
 Downloading https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/11-3-26%20AB%20Voter%20File%20as%20of%2011-3-26%202pm.txt
   accepted: 311,329; unmapped municipalities: 826
@@ -32,16 +51,16 @@ Downloading https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/11-
   wrote docs/data/me/2026.json (20 KB)
 == 2022: already built, skipping
   wrote docs/data/me/manifest.json (0 KB)
-[09:23:51] mi
+[12:26:48] mi
 mi: no early-vote source configured; skipping
 No registration config; skipping
-[09:23:51] mn
+[12:26:48] mn
 mn: no early-vote source configured; skipping
 No registration config; skipping
-[09:23:51] mt
+[12:26:49] mt
 mt: no early-vote source configured; skipping
 No registration config; skipping
-[09:23:52] nc
+[12:26:49] nc
 == NC 2026
 Downloading https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/absentee_20261103.zip
   127.2 MB
@@ -55,21 +74,21 @@ Downloading https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/absentee_20261
 == 2024: already built, skipping
 == 2020: already built, skipping
   wrote docs/data/nc/manifest.json (1 KB)
-[09:24:10] ne
+[12:27:15] ne
 ne: no early-vote source configured; skipping
 No registration config; skipping
-[09:24:10] nh
+[12:27:15] nh
 nh: no early-vote source configured; skipping
 No registration config; skipping
-[09:24:11] tx
+[12:27:16] tx
   Dallas 2026: https://www.dallascountyvotes.org/wp-content/uploads/2026/10/Early-Voting-Turnout-By-Date-Location-Report_10.30.26.xlsx
   Dallas 2022 unavailable: XMLSyntaxError('no text parsed from document')
   tx dallas: ok
 tx: no early-vote source configured; skipping
 No registration config; skipping
-[09:24:12] vt
+[12:27:18] vt
 vt: no early-vote source configured; skipping
 No registration config; skipping
-[09:24:12] wi
+[12:27:18] wi
 wi: no early-vote source configured; skipping
 No registration config; skipping

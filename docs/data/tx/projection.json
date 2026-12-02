@@ -53,10 +53,10 @@
      "label": "2024 president (TX)",
      "base": -13.88,
      "national_then": -1.5,
-     "generic": 8.73,
+     "generic": 8.67,
      "swing_factor": 1.0,
-     "swing": 10.23,
-     "generic_margin": -3.65,
+     "swing": 10.17,
+     "generic_margin": -3.71,
      "candidate_adjustment": 0.59,
      "candidates": [
       {
@@ -72,7 +72,7 @@
       }
      ],
      "carry_forward": 0.4,
-     "margin": -3.06,
+     "margin": -3.12,
      "note": null
     },
     "polls": {
@@ -132,10 +132,10 @@
      "label": "2024 president (TX)",
      "base": -13.88,
      "national_then": -1.5,
-     "generic": 8.73,
+     "generic": 8.67,
      "swing_factor": 1.0,
-     "swing": 10.23,
-     "generic_margin": -3.65,
+     "swing": 10.17,
+     "generic_margin": -3.71,
      "candidate_adjustment": 0.78,
      "candidates": [
       {
@@ -151,7 +151,7 @@
       }
      ],
      "carry_forward": 0.4,
-     "margin": -2.87,
+     "margin": -2.93,
      "note": null
     },
     "polls": {
@@ -166,7 +166,7 @@
   }
  ],
  "ev_notes": [],
- "generated_at": "2026-12-01T09:24:14+00:00",
+ "generated_at": "2026-12-02T12:27:21+00:00",
  "assumptions": {
   "dem": 0.92,
   "rep": 0.92,
@@ -177,7 +177,7 @@
   "c_weight": 0.25,
   "c_cap": 2.0,
   "k_at_30_days": 2.0,
-  "days_left": -28,
+  "days_left": -29,
   "k_now": 0.0
  }
 }

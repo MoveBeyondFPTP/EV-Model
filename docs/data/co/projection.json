@@ -44,19 +44,19 @@
     ]
    },
    "projection": {
-    "center": 19.79,
-    "lo": 19.79,
-    "hi": 19.79,
+    "center": 19.73,
+    "lo": 19.73,
+    "hi": 19.73,
     "rating": "Solid Hickenlooper",
     "range_basis": "inputs",
     "environment": {
      "label": "2024 president (CO)",
      "base": 11.29,
      "national_then": -1.5,
-     "generic": 8.73,
+     "generic": 8.67,
      "swing_factor": 1.0,
-     "swing": 10.23,
-     "generic_margin": 21.52,
+     "swing": 10.17,
+     "generic_margin": 21.46,
      "candidate_adjustment": -1.73,
      "candidates": [
       {
@@ -72,12 +72,12 @@
       }
      ],
      "carry_forward": 0.4,
-     "margin": 19.79,
+     "margin": 19.73,
      "note": null
     },
     "polls": null,
     "poll_weight": 0.0,
-    "start": 19.79,
+    "start": 19.73,
     "early_vote": null
    }
   },
@@ -128,10 +128,10 @@
      "label": "2024 president (CO)",
      "base": 11.29,
      "national_then": -1.5,
-     "generic": 8.73,
+     "generic": 8.67,
      "swing_factor": 1.0,
-     "swing": 10.23,
-     "generic_margin": 21.52,
+     "swing": 10.17,
+     "generic_margin": 21.46,
      "candidate_adjustment": 1.08,
      "candidates": [
       {
@@ -147,7 +147,7 @@
       }
      ],
      "carry_forward": 0.4,
-     "margin": 22.6,
+     "margin": 22.54,
      "note": null
     },
     "polls": {
@@ -539,7 +539,7 @@
   }
  ],
  "ev_notes": [],
- "generated_at": "2026-12-01T09:24:14+00:00",
+ "generated_at": "2026-12-02T12:27:21+00:00",
  "assumptions": {
   "dem": 0.92,
   "rep": 0.92,
@@ -550,7 +550,7 @@
   "c_weight": 0.25,
   "c_cap": 2.0,
   "k_at_30_days": 2.0,
-  "days_left": -28,
+  "days_left": -29,
   "k_now": 0.0
  }
 }
