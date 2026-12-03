@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:07:11+00:00",
+ "generated_at": "2026-12-03T16:33:01+00:00",
  "generic": {
   "avg": 8.67,
   "n": 2,
@@ -8,7 +8,7 @@
    {
     "pollster": "Ipsos",
     "end_date": "2026-11-02",
-    "age": 30,
+    "age": 31,
     "population": "lv",
     "sample_size": 1212,
     "dem": 52.0,
@@ -16,12 +16,12 @@
     "margin": 8.33,
     "partisan": false,
     "url": "https://www.ipsos.com/en-us/reutersipsos-early-november-survey",
-    "weight": 0.322
+    "weight": 0.306
    },
    {
     "pollster": "Pew Research Center",
     "end_date": "2026-10-04",
-    "age": 59,
+    "age": 60,
     "population": "rv",
     "sample_size": 3917,
     "dem": 44.0,
@@ -29,7 +29,7 @@
     "margin": 10.0,
     "partisan": false,
     "url": "https://www.pewresearch.org/politics/2026/10/08/with-americans-in-a-sour-mood-democratic-voters-are-more-engaged-in-midterms",
-    "weight": 0.081
+    "weight": 0.077
    }
   ]
  },
@@ -263,11 +263,11 @@
      "rep_party": "R",
      "place": null,
      "yes": null,
-     "center": 8.95,
-     "lo": 8.95,
-     "hi": 8.95,
+     "center": 8.88,
+     "lo": 8.88,
+     "hi": 8.88,
      "rating": "Likely Ossoff",
-     "n_polls": 6
+     "n_polls": 5
     },
     {
      "id": "governor",
@@ -279,11 +279,11 @@
      "rep_party": "R",
      "place": null,
      "yes": null,
-     "center": -0.69,
-     "lo": -0.69,
-     "hi": -0.69,
+     "center": -0.61,
+     "lo": -0.61,
+     "hi": -0.61,
      "rating": "Toss-up, slight edge Jackson",
-     "n_polls": 6
+     "n_polls": 5
     }
    ]
   },

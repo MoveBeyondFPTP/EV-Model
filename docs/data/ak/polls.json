@@ -3,7 +3,7 @@
  "source_url": "https://votehub.com/polls/",
  "license": "CC BY 4.0",
  "method": "One poll per pollster from the last 30 days (60 if fewer than 3), likely voters preferred, weighted by recency (half-life 14 days) and sample size; partisan or internal polls count half. Margins are two-party.",
- "fetched_at": "2026-12-02T16:07:10+00:00",
+ "fetched_at": "2026-12-03T16:33:00+00:00",
  "races": {
   "senate": {
    "avg": 1.95,
@@ -13,7 +13,7 @@
     {
      "pollster": "The New York Times/Siena University",
      "end_date": "2026-10-30",
-     "age": 33,
+     "age": 34,
      "population": "lv",
      "sample_size": 610,
      "dem": 48.0,
@@ -21,12 +21,12 @@
      "margin": 2.13,
      "partisan": false,
      "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-ak-poll-toplines.html",
-     "weight": 0.197
+     "weight": 0.187
     },
     {
      "pollster": "Data for Progress",
      "end_date": "2026-10-16",
-     "age": 47,
+     "age": 48,
      "population": "lv",
      "sample_size": 671,
      "dem": 51.0,
@@ -34,12 +34,12 @@
      "margin": 2.0,
      "partisan": false,
      "url": "https://www.dataforprogress.org/blog/2026/10/20/every-statewide-race-in-alaska-is-close-as-7-in-10-voters-worry-about-affording-gas-and-food",
-     "weight": 0.103
+     "weight": 0.098
     },
     {
      "pollster": "Public Policy Polling",
      "end_date": "2026-10-15",
-     "age": 48,
+     "age": 49,
      "population": "rv",
      "sample_size": 578,
      "dem": 48.0,
@@ -47,7 +47,7 @@
      "margin": 1.05,
      "partisan": true,
      "url": "https://x.com/AndrewSolender/status/2110867168892014803",
-     "weight": 0.046
+     "weight": 0.043
     }
    ]
   },
@@ -59,7 +59,7 @@
     {
      "pollster": "The New York Times/Siena University",
      "end_date": "2026-10-30",
-     "age": 33,
+     "age": 34,
      "population": "lv",
      "sample_size": 610,
      "dem": 54.0,
@@ -67,12 +67,12 @@
      "margin": 8.0,
      "partisan": false,
      "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-ak-poll-toplines.html",
-     "weight": 0.197
+     "weight": 0.187
     },
     {
      "pollster": "Alaska Survey Research",
      "end_date": "2026-10-25",
-     "age": 38,
+     "age": 39,
      "population": "lv",
      "sample_size": 1068,
      "dem": 53.4,
@@ -80,12 +80,12 @@
      "margin": 6.8,
      "partisan": false,
      "url": "https://x.com/The_Real_ASR/status/2114855199819051178",
-     "weight": 0.203
+     "weight": 0.193
     },
     {
      "pollster": "Data for Progress",
      "end_date": "2026-10-16",
-     "age": 47,
+     "age": 48,
      "population": "lv",
      "sample_size": 629,
      "dem": 53.0,
@@ -93,7 +93,7 @@
      "margin": 6.0,
      "partisan": false,
      "url": "https://www.dataforprogress.org/blog/2026/10/20/every-statewide-race-in-alaska-is-close-as-7-in-10-voters-worry-about-affording-gas-and-food",
-     "weight": 0.1
+     "weight": 0.095
     }
    ]
   },
@@ -105,7 +105,7 @@
     {
      "pollster": "Alaska Survey Research",
      "end_date": "2026-10-25",
-     "age": 38,
+     "age": 39,
      "population": "lv",
      "sample_size": 1068,
      "dem": 52.7,
@@ -113,12 +113,12 @@
      "margin": 5.4,
      "partisan": false,
      "url": "https://x.com/The_Real_ASR/status/2115125751553106385",
-     "weight": 0.203
+     "weight": 0.193
     },
     {
      "pollster": "Fabrizio Ward / Impact Research",
      "end_date": "2026-09-11",
-     "age": 82,
+     "age": 83,
      "population": "lv",
      "sample_size": 800,
      "dem": 47.0,
@@ -126,7 +126,7 @@
      "margin": 3.3,
      "partisan": false,
      "url": "https://en.wikipedia.org/wiki/2026_Alaska_Measure_2",
-     "weight": 0.02
+     "weight": 0.019
     }
    ],
    "source": "Alaska Survey Research (X) and Wikipedia, 2026 Alaska Measure 2",
