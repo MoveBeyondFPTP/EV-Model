@@ -3,17 +3,17 @@
  "source_url": "https://votehub.com/polls/",
  "license": "CC BY 4.0",
  "method": "One poll per pollster from the last 30 days (60 if fewer than 3), likely voters preferred, weighted by recency (half-life 14 days) and sample size; partisan or internal polls count half. Margins are two-party.",
- "fetched_at": "2026-12-03T20:33:59+00:00",
+ "fetched_at": "2026-12-04T21:59:37+00:00",
  "races": {
   "senate": {
-   "avg": 2.97,
-   "n": 4,
+   "avg": 2.71,
+   "n": 3,
    "window_days": 60,
    "polls": [
     {
      "pollster": "AtlasIntel",
      "end_date": "2026-11-01",
-     "age": 32,
+     "age": 33,
      "population": "lv",
      "sample_size": 2133,
      "dem": 48.0,
@@ -21,12 +21,12 @@
      "margin": 2.13,
      "partisan": false,
      "url": "https://pollstergraph.com/poll/exclusive-atlas-us-mn-20261101-senate",
-     "weight": 0.308
+     "weight": 0.293
     },
     {
      "pollster": "InsiderAdvantage",
      "end_date": "2026-10-30",
-     "age": 34,
+     "age": 35,
      "population": "lv",
      "sample_size": 1200,
      "dem": 49.0,
@@ -34,12 +34,12 @@
      "margin": 3.16,
      "partisan": false,
      "url": "https://insideradvantage.com/insideradvantage-final-minnesota-senate-survey-flanagan-49-tafoya-46/",
-     "weight": 0.263
+     "weight": 0.25
     },
     {
      "pollster": "SurveyUSA",
      "end_date": "2026-10-12",
-     "age": 52,
+     "age": 53,
      "population": "lv",
      "sample_size": 718,
      "dem": 45.0,
@@ -47,20 +47,7 @@
      "margin": 3.45,
      "partisan": false,
      "url": "https://kstp.com/kstp-news/top-news/kstp-surveyusa-poll-swing-in-senate-and-ag-races-klobuchar-up-slightly-on-demuth/",
-     "weight": 0.083
-    },
-    {
-     "pollster": "GQR",
-     "end_date": "2026-10-04",
-     "age": 60,
-     "population": "lv",
-     "sample_size": 800,
-     "dem": 50.0,
-     "rep": 42.0,
-     "margin": 8.7,
-     "partisan": true,
-     "url": "https://x.com/DrewSav/status/2108502733045334207",
-     "weight": 0.03
+     "weight": 0.079
     }
    ]
   },
@@ -72,7 +59,7 @@
     {
      "pollster": "Survey 160",
      "end_date": "2026-11-01",
-     "age": 32,
+     "age": 33,
      "population": "lv",
      "sample_size": 1365,
      "dem": 53.0,
@@ -80,12 +67,12 @@
      "margin": 11.58,
      "partisan": false,
      "url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states",
-     "weight": 0.308
+     "weight": 0.293
     },
     {
      "pollster": "State Navigate",
      "end_date": "2026-10-28",
-     "age": 36,
+     "age": 37,
      "population": "lv",
      "sample_size": 806,
      "dem": 52.0,
@@ -93,12 +80,12 @@
      "margin": 10.64,
      "partisan": false,
      "url": "https://articles.statenavigate.com/mn/new-minnesota-governor-poll-shows-amy-klobuchars-crossover-appeal-fading/",
-     "weight": 0.195
+     "weight": 0.186
     },
     {
      "pollster": "SurveyUSA",
      "end_date": "2026-10-12",
-     "age": 52,
+     "age": 53,
      "population": "lv",
      "sample_size": 718,
      "dem": 48.0,
@@ -106,12 +93,12 @@
      "margin": 7.87,
      "partisan": false,
      "url": "https://kstp.com/kstp-news/top-news/kstp-surveyusa-poll-swing-in-senate-and-ag-races-klobuchar-up-slightly-on-demuth/",
-     "weight": 0.083
+     "weight": 0.079
     },
     {
      "pollster": "Mason-Dixon",
      "end_date": "2026-10-07",
-     "age": 57,
+     "age": 58,
      "population": "lv",
      "sample_size": 800,
      "dem": 50.0,
@@ -119,7 +106,7 @@
      "margin": 9.89,
      "partisan": false,
      "url": "https://www.startribune.com/minnesota-poll-klobuchar-demuth-governor/601887444",
-     "weight": 0.069
+     "weight": 0.065
     }
    ]
   }

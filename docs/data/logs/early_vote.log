@@ -1,13 +1,13 @@
-[20:33:17] ak
+[21:59:05] ak
 ak: no early-vote source configured; skipping
 No registration config; skipping
-[20:33:17] ca
+[21:59:05] ca
 ca: no early-vote source configured; skipping
 No registration config; skipping
-[20:33:18] co
+[21:59:06] co
 co: no early-vote source configured; skipping
 No registration config; skipping
-[20:33:18] fl
+[21:59:06] fl
   retry 1 for https://electionfiles.floridados.gov/countyballotreportfiles/Stats_50901_EarlyVoted.txt: HTTPError('404 Client Error: Not Found for url: https://electionfiles.floridados.gov/countyballotreportfiles/Stats_50901_EarlyVoted.txt')
   retry 2 for https://electionfiles.floridados.gov/countyballotreportfiles/Stats_50901_EarlyVoted.txt: HTTPError('404 Client Error: Not Found for url: https://electionfiles.floridados.gov/countyballotreportfiles/Stats_50901_EarlyVoted.txt')
   retry 3 for https://electionfiles.floridados.gov/countyballotreportfiles/Stats_50901_EarlyVoted.txt: HTTPError('404 Client Error: Not Found for url: https://electionfiles.floridados.gov/countyballotreportfiles/Stats_50901_EarlyVoted.txt')
@@ -30,37 +30,37 @@ Traceback (most recent call last):
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://electionfiles.floridados.gov/countyballotreportfiles/Stats_50901_EarlyVoted.txt
 No registration config; skipping
-[20:33:21] ga
+[21:59:08] ga
 ga: no early-vote source configured; skipping
 No registration config; skipping
-[20:33:21] hi
+[21:59:08] hi
 hi: no early-vote source configured; skipping
 No registration config; skipping
-[20:33:22] ia
+[21:59:09] ia
 ia: no early-vote source configured; skipping
 No registration config; skipping
-[20:33:22] ks
+[21:59:09] ks
 ks: no early-vote source configured; skipping
 No registration config; skipping
-[20:33:23] me
+[21:59:09] me
 == ME 2026
-Downloading https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/11-3-26%20AB%20Voter%20File%20as%20of%2011-3-26%202pm.txt
-  accepted: 311,329; unmapped municipalities: 826
-  accepted rows: 311,329
-  unique accepted ballots: 311,329; as of 2026-11-03
+Downloading https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/11-3-26%20AB%20Voter%20File%20%28FINAL%29.txt
+  accepted: 316,580; unmapped municipalities: 832
+  accepted rows: 316,580
+  unique accepted ballots: 316,574; as of 2026-11-03
   wrote docs/data/me/2026.json (20 KB)
 == 2022: already built, skipping
   wrote docs/data/me/manifest.json (0 KB)
-[20:33:26] mi
+[21:59:13] mi
 mi: no early-vote source configured; skipping
 No registration config; skipping
-[20:33:27] mn
+[21:59:13] mn
 mn: no early-vote source configured; skipping
 No registration config; skipping
-[20:33:28] mt
+[21:59:14] mt
 mt: no early-vote source configured; skipping
 No registration config; skipping
-[20:33:28] nc
+[21:59:14] nc
 == NC 2026
 Downloading https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/absentee_20261103.zip
   127.2 MB
@@ -74,21 +74,20 @@ Downloading https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/absentee_20261
 == 2024: already built, skipping
 == 2020: already built, skipping
   wrote docs/data/nc/manifest.json (1 KB)
-[20:33:55] ne
+[21:59:35] ne
 ne: no early-vote source configured; skipping
 No registration config; skipping
-[20:33:55] nh
+[21:59:35] nh
 nh: no early-vote source configured; skipping
 No registration config; skipping
-[20:33:56] tx
+[21:59:36] tx
   Dallas 2026: https://www.dallascountyvotes.org/wp-content/uploads/2026/10/Early-Voting-Turnout-By-Date-Location-Report_10.30.26.xlsx
-  Dallas 2022 unavailable: XMLSyntaxError('no text parsed from document')
   tx dallas: ok
 tx: no early-vote source configured; skipping
 No registration config; skipping
-[20:33:58] vt
+[21:59:37] vt
 vt: no early-vote source configured; skipping
 No registration config; skipping
-[20:33:58] wi
+[21:59:37] wi
 wi: no early-vote source configured; skipping
 No registration config; skipping

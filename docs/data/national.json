@@ -3,16 +3,16 @@
  "source_url": "https://votehub.com/polls/",
  "license": "CC BY 4.0",
  "method": "One poll per pollster from the last 30 days (60 if fewer than 3), likely voters preferred, weighted by recency (half-life 14 days) and sample size; partisan or internal polls count half. Margins are two-party.",
- "fetched_at": "2026-12-03T20:33:59+00:00",
+ "fetched_at": "2026-12-04T21:59:37+00:00",
  "generic": {
-  "avg": 8.67,
-  "n": 2,
+  "avg": 8.33,
+  "n": 1,
   "window_days": 60,
   "polls": [
    {
     "pollster": "Ipsos",
     "end_date": "2026-11-02",
-    "age": 31,
+    "age": 32,
     "population": "lv",
     "sample_size": 1212,
     "dem": 52.0,
@@ -20,20 +20,7 @@
     "margin": 8.33,
     "partisan": false,
     "url": "https://www.ipsos.com/en-us/reutersipsos-early-november-survey",
-    "weight": 0.306
-   },
-   {
-    "pollster": "Pew Research Center",
-    "end_date": "2026-10-04",
-    "age": 60,
-    "population": "rv",
-    "sample_size": 3917,
-    "dem": 44.0,
-    "rep": 36.0,
-    "margin": 10.0,
-    "partisan": false,
-    "url": "https://www.pewresearch.org/politics/2026/10/08/with-americans-in-a-sour-mood-democratic-voters-are-more-engaged-in-midterms",
-    "weight": 0.077
+    "weight": 0.291
    }
   ]
  },
