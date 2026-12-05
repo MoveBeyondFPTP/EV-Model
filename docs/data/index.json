@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T21:59:38+00:00",
+ "generated_at": "2026-12-05T02:27:45+00:00",
  "generic": {
   "avg": 8.33,
   "n": 1,
@@ -8,7 +8,7 @@
    {
     "pollster": "Ipsos",
     "end_date": "2026-11-02",
-    "age": 32,
+    "age": 33,
     "population": "lv",
     "sample_size": 1212,
     "dem": 52.0,
@@ -16,7 +16,7 @@
     "margin": 8.33,
     "partisan": false,
     "url": "https://www.ipsos.com/en-us/reutersipsos-early-november-survey",
-    "weight": 0.291
+    "weight": 0.277
    }
   ]
  },
@@ -330,11 +330,11 @@
      "rep_party": "R",
      "place": null,
      "yes": null,
-     "center": -0.34,
-     "lo": -0.34,
-     "hi": -0.34,
+     "center": -0.25,
+     "lo": -0.25,
+     "hi": -0.25,
      "rating": "Toss-up",
-     "n_polls": 11
+     "n_polls": 10
     },
     {
      "id": "governor",
@@ -346,11 +346,11 @@
      "rep_party": "R",
      "place": null,
      "yes": null,
-     "center": 7.07,
-     "lo": 7.07,
-     "hi": 7.07,
-     "rating": "Likely Sand",
-     "n_polls": 9
+     "center": 6.91,
+     "lo": 6.91,
+     "hi": 6.91,
+     "rating": "Lean Sand",
+     "n_polls": 8
     }
    ]
   },
@@ -410,11 +410,11 @@
      "rep_party": "R",
      "place": null,
      "yes": null,
-     "center": 5.09,
-     "lo": 4.72,
-     "hi": 5.46,
+     "center": 5.07,
+     "lo": 4.7,
+     "hi": 5.44,
      "rating": "Lean Jackson",
-     "n_polls": 9
+     "n_polls": 8
     },
     {
      "id": "governor",
@@ -426,11 +426,11 @@
      "rep_party": "R",
      "place": null,
      "yes": null,
-     "center": 11.28,
-     "lo": 10.91,
-     "hi": 11.65,
+     "center": 11.12,
+     "lo": 10.75,
+     "hi": 11.49,
      "rating": "Likely Pingree",
-     "n_polls": 9
+     "n_polls": 8
     }
    ]
   },

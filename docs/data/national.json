@@ -3,7 +3,7 @@
  "source_url": "https://votehub.com/polls/",
  "license": "CC BY 4.0",
  "method": "One poll per pollster from the last 30 days (60 if fewer than 3), likely voters preferred, weighted by recency (half-life 14 days) and sample size; partisan or internal polls count half. Margins are two-party.",
- "fetched_at": "2026-12-04T21:59:37+00:00",
+ "fetched_at": "2026-12-05T02:27:43+00:00",
  "generic": {
   "avg": 8.33,
   "n": 1,
@@ -12,7 +12,7 @@
    {
     "pollster": "Ipsos",
     "end_date": "2026-11-02",
-    "age": 32,
+    "age": 33,
     "population": "lv",
     "sample_size": 1212,
     "dem": 52.0,
@@ -20,7 +20,7 @@
     "margin": 8.33,
     "partisan": false,
     "url": "https://www.ipsos.com/en-us/reutersipsos-early-november-survey",
-    "weight": 0.291
+    "weight": 0.277
    }
   ]
  },
