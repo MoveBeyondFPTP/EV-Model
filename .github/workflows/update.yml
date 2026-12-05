@@ -1,11 +1,10 @@
 name: Update early vote data
 
 on:
-  schedule:
-    # NCSBE posts the refreshed file each morning Eastern. Run at ~10:17 and
-    # ~16:17 Eastern (14:17 and 20:17 UTC) to catch late postings.
-    - cron: "17 14 * * *"
-    - cron: "17 20 * * *"
+  # Scheduled runs turned off after the 2026 election. To turn them back on, restore:
+  # schedule:
+  #   - cron: "17 14 * * *"
+  #   - cron: "17 20 * * *"
   push:
     branches: [main]
     paths:
